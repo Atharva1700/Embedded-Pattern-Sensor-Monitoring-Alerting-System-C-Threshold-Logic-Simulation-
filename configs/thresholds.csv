@@ -1,0 +1,6 @@
+sensor_id,description,high_warning,high_caution,high_advisory,low_advisory,low_caution,low_warning,hysteresis
+ENG1_OIL_TEMP,Engine 1 Oil Temperature (deg C),140,125,110,,,,2.0
+ENG2_OIL_TEMP,Engine 2 Oil Temperature (deg C),140,125,110,,,,2.0
+HYD_SYS_PRESS,Hydraulic System Pressure (psi),,,,2500,2200,1800,50
+CABIN_ALT,Cabin Altitude (ft),10000,9000,8500,,,,100
+FUEL_QTY_TOTAL,Total Fuel Quantity (lb),,,,3000,2000,1000,50
